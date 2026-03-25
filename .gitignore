@@ -1,0 +1,19 @@
+# Environment files — NEVER commit these
+.env
+.env.local
+.env.production
+
+# Java / Maven
+backend/target/
+*.class
+*.jar
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
